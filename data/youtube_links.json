@@ -1,0 +1,579 @@
+{
+  "Quantitative Aptitude": {
+    "Simplification": [
+      {"title": "Video 1", "url": "https://youtu.be/RZxyYLzzWBI?si=uNv5a41aL4vuKPoe"},
+      {"title": "Video 2", "url": "https://youtu.be/6rtQlUn_ay8?si=WoAQdn22RfA9MkTq"},
+      {"title": "Video 3", "url": "https://youtu.be/Ahc7PhLObJI?si=TYgZCJWaOkmC2fW1"}
+    ],
+    "Approximation": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": "https://youtu.be/lTuWPSK0S7A?si=_d7aWRP7se_sLFWH"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Number Series": [
+      {"title": "Video 1", "url": "https://youtu.be/c6LWQmvCMJ0?si=b9s-b-8B0z2hNge0"},
+      {"title": "Video 2", "url": "https://youtu.be/4bP2ipOsND0?si=F0-ncXiwZDgpISR5"},
+      {"title": "Video 3", "url": ""}
+    ],  
+    "Quadratic Equation": [
+      {"title": "Video 1", "url": "https://youtu.be/xNgSWQec3-o?si=Ry3eAhNSA84y8opN"},
+      {"title": "Video 2", "url": "https://youtu.be/3yptXEDG3ko?si=oO7y_a7g4riZ15aK"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Data Interpretation": [
+      {"title": "Video 1", "url": "https://youtu.be/MV00SQU_f7E?si=Osw99Dlif7wMJngx"},
+      {"title": "Video 2", "url": "https://youtu.be/cAf9UpvSWJQ?si=KdzhEmrOfAFCoA29"},
+      {"title": "Video 3", "url": "https://youtu.be/AAyTx_E8B2w?si=vh8pTGd7zv8hkoqY"}
+    ],
+    "Quantity Comparison": [
+      {"title": "Video 1", "url": "https://youtu.be/FGdOwjY3OFk?si=dPnokHTp88IwrsQx"},
+      {"title": "Video 2", "url": "https://youtu.be/rqFz8EpMmLY?si=7eNHgOQk5wLwYTbY"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Data Sufficiency": [
+      {"title": "Video 1", "url": "https://youtu.be/0AsTYtVl2Ms?si=MATs0V4gbtQ_50Lx"},
+      {"title": "Video 2", "url": "https://youtu.be/hz5anmieuBI?si=cAUuJnG4YVJ-ZhZN"},
+      {"title": "Video 3", "url": "https://youtu.be/6XNLyru8Dp8?si=2WmzLUlQ-3XYECQR"}
+    ],
+    "Permutation & Combination": [
+      {"title": "Video 1", "url": "https://youtu.be/gYT72Rzh3Iw?si=2Qfq7VvSz6IZwM1e"},
+      {"title": "Video 2", "url": "https://youtu.be/Cbkm4HLy41M?si=-dWbi32zLLc9w7vU"},
+      {"title": "Video 3", "url": "https://youtu.be/z1F9Ou48Xao?si=wIeeTsZPgdX8eKFq"}
+    ],
+    "Probability": [
+      {"title": "Video 1", "url": "https://youtu.be/KOEEZn2xR3k?si=uzEEJyG-kTqlzn0v"},
+      {"title": "Video 2", "url": "https://youtu.be/wEm712bTeb4?si=ZJidaOiGmZ-FFU2a"},
+      {"title": "Video 3", "url": "="}
+    ],
+    "Percentage": [
+      {"title": "Video 1", "url": "https://youtu.be/5pvrKPgLBqw?si=pmTpCib9SRDBeJ28"},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": "https://youtu.be/VZdsPEGMg4g?si=xijp5-vGuP9C5t5j"}
+    ],
+    "Profit & Loss": [
+      {"title": "Video 1", "url": "https://youtu.be/XjVmbk1a5nU?si=6IpgxGZhaDaHH-FM"},
+      {"title": "Video 2", "url": "https://youtu.be/JsaqlVkUpaA?si=-UtFKkWrfJ7VsWOw"},
+      {"title": "Video 3", "url": "https://youtu.be/_9kJxFeCwrU?si=DvYGJ2TRhORgaaYr"}
+    ],
+    "Simple Interest": [
+      {"title": "Video 1", "url": "https://youtu.be/FrTP_DiDVbE?si=ME_NArHqmYaNva1W"},
+      {"title": "Video 2", "url": "https://youtu.be/-1v5i_f6238?si=2pDQR0b6fRG9sHSl"},
+      {"title": "Video 3", "url": "https://youtu.be/2I2QdhQ6Zig?si=NfvoFTC3owRQw86q"}
+    ],
+    "Compound Interest": [
+      {"title": "Video 1", "url": "https://youtu.be/BPPObdJQ7Jw?si=jsGiUo5XE00Tv3rP"},
+      {"title": "Video 2", "url": "https://youtu.be/FrhjIVEUWn0?si=WV7Ayy8EjaURWAOM"},
+      {"title": "Video 3", "url": "https://youtu.be/QP-AZ1muaMA?si=uXq6lyYAJC32bKHK"}
+    ],
+    "Ratio & Proportion": [
+      {"title": "Video 1", "url": "https://youtu.be/xRLNYich5Ls?si=ZDckGqZI2Hjl5gka"},
+      {"title": "Video 2", "url": "https://youtu.be/30VQd4GDqPA?si=JkkUVLASKozTAUkE"},
+      {"title": "Video 3", "url": "https://youtu.be/y-FxtF4imXs?si=WXWPy9JPAgJfznUo"}
+    ],
+    "Partnership": [
+      {"title": "Video 1", "url": "https://youtu.be/vk5RyHTX8wA?si=2zLIhwef87sb8mWp"},
+      {"title": "Video 2", "url": "https://youtu.be/-6l6fBUbbys?si=I6Y2B36rx88iUbuB"},
+      {"title": "Video 3", "url": "https://youtu.be/ldr8T8TzDLk?si=c9VrG5w7ZNylpStK"}
+    ],
+    "Average": [
+      {"title": "Video 1", "url": "https://youtu.be/w5Vel3L0OwY?si=w5TFX8rj677Cdo-V"},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Age Problems": [
+      {"title": "Video 1", "url": "https://youtu.be/ORBkQzwxQd4?si=k_B9h-_IjXYIDqQ1"},
+      {"title": "Video 2", "url": "https://youtu.be/UibIqN7m6Lo?si=WX5XlbuaBVWpZRa6"},
+      {"title": "Video 3", "url": "https://youtu.be/33MF6bOaLgA?si=pBSaVGbUE3Of5PXu"}
+    ],
+     "Boat & Stream": [
+      {"title": "Video 1", "url": "https://youtu.be/Agnaf5cv9lY?si=5XxXczKt2EC0ybvX"},
+      {"title": "Video 2", "url": "https://youtu.be/VxY5-oHZBfc?si=WzjhF-wgOJFy42oO"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Time & Work": [
+      {"title": "Video 1", "url": "https://youtu.be/OBr0ou7qZkc?si=yQ3SSZrVkCDnwDN1"},
+      {"title": "Video 2", "url": "https://youtu.be/aTMGC65E4Iw?si=lSwPa3OsN8tiR3UW"},
+      {"title": "Video 3", "url": "https://youtu.be/w74KP-C6h-g?si=JE9rmGbUfgEiKp5z"}
+    ],
+    "Pipes & Cistern": [
+      {"title": "Video 1", "url": "https://youtu.be/nXoU0dFXByo?si=R5SCuUAatE7P9Llj"},
+      {"title": "Video 2", "url": "https://youtu.be/8Rb1BbB7fwE?si=_qR0OT-5jIt2JMGy"},
+      {"title": "Video 3", "url": "https://youtu.be/tkFV7Cbh8TM?si=jfxJF6u50EtfmfGl"}
+    ],
+    "Time Speed Distance": [
+      {"title": "Video 1", "url": "https://youtu.be/YE8K_9eRYfU?si=mq-Vs2ZbTuqLuFuf"},
+      {"title": "Video 2", "url": "https://youtu.be/aTMGC65E4Iw?si=S3JftWzM2Qh_gx0_"},
+      {"title": "Video 3", "url": "https://youtu.be/n2jMgSKr2vA?si=tyiuTc6ymEDnjiK7"}
+    ],
+    "Mixture & Alligation": [
+      {"title": "Video 1", "url": "https://youtu.be/PQ8ux_3hdT4?si=8WumNZpByPIhyNf8"},
+      {"title": "Video 2", "url": "https://youtu.be/3f781dRxYdI?si=1i4ZQIpS4tkVEiNd"},
+      {"title": "Video 3", "url": "https://youtu.be/SYjj_4DV8gE?si=FU52TKECBr6kcTQh"}
+    ]
+
+  },
+
+  "Reasoning": {
+    "Puzzle": [
+      {"title": "Video 1", "url": "https://youtu.be/8cTNaT2btvg?si=OqbnrZIDVTssa48Y"},
+      {"title": "Video 2", "url": "https://youtu.be/UIxxG7SbijA?si=DVS65BGPdgJmSjBa"},
+      {"title": "Video 3", "url": "https://youtu.be/9ndSnltVmgs?si=D0l_-wJrWYLTBLd2"}
+    ],
+    "Seating Arrangement": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": "https://youtu.be/9ndSnltVmgs?si=-PzLVirNgnliakjP"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Syllogism": [
+      {"title": "Video 1", "url": "https://youtu.be/DZmrm58fWOI?si=kffvNm1RX8pkxeZD"},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": "https://youtu.be/bs3Fc-7Qsd0?si=t0QihLaHKdyIvafO"}
+    ],
+    "Inequality": [
+      {"title": "Video 1", "url": "https://youtu.be/Ttlg4H1nrj8?si=ngoHUOVhIDkzL_yn"},
+      {"title": "Video 2", "url": "https://www.youtube.com/live/lM0XajcT-Gg?si=6AL6aKO_dTf2ibiW"},
+      {"title": "Video 3", "url": "https://youtu.be/WrG-HyyDOKI?si=hQP7F2zG-7LeuYo2"}
+    ],
+    "Blood Relation": [
+      {"title": "Video 1", "url": "https://youtu.be/I-JT3WWXIu0?si=ak_MHrvZNtGtrZyV"},
+      {"title": "Video 2", "url": "https://youtu.be/sJ6MRHKH7pM?si=6b433BDi-Lo4cwTl"},
+      {"title": "Video 3", "url": "https://youtu.be/HDdNjNsFyQU?si=muceT88M98Zl2bYH"}
+    ],
+    "Direction Sense": [
+      {"title": "Video 1", "url": "https://youtu.be/xjG2gdUbfco?si=JMC41XPdFajBCwSY"},
+      {"title": "Video 2", "url": "https://youtu.be/cLaN8YzXLFQ?si=yq_zZp23jcxATAV5"},
+      {"title": "Video 3", "url": "https://youtu.be/ZMMCZSKTzm0?si=Rf2-EcFLe21oXYB9"}
+    ],
+    "Order & Ranking": [
+      {"title": "Video 1", "url": "https://youtu.be/pbEc1ewGsos?si=W5wawmcw1_9NdywK"},
+      {"title": "Video 2", "url": "https://youtu.be/FXeQm8P2AP0?si=9RJqirqLhFvX2LiD"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Coding Decoding": [
+      {"title": "Video 1", "url": "https://youtu.be/RqpuoOubWkk?si=K8EAHVjOvjfiuEEs"},
+      {"title": "Video 2", "url": "https://youtu.be/ZoHQJJv_ur4?si=B_n9t9-j0xZbAufd"},
+      {"title": "Video 3", "url": "https://youtu.be/b7OpISz3ihg?si=EOKV6M8ETpFdj6eF"}
+    ],
+    "Alphanumeric Series": [
+      {"title": "Video 1", "url": "https://youtu.be/9-lZIqNNckY?si=OiiInw8ifLXFam1V"},
+      {"title": "Video 2", "url": "https://youtu.be/gi_7qz2Uljg?si=Z9NvsJWWEwth1kel"},
+      {"title": "Video 3", "url": "https://youtu.be/9XFsDU0eUQg?si=uZ9U8FLwKn5KZKVn"}
+    ],
+    "Input Output": [
+      {"title": "Video 1", "url": "https://youtu.be/-pBIGzwCUCY?si=ptgvdhcTgKq1QJ8c"},
+      {"title": "Video 2", "url": "https://youtu.be/7DmKIz881m4?si=h2fyhDtdKp5hmTW1"},
+      {"title": "Video 3", "url": "https://youtu.be/IIU3cRIUwws?si=e2j8HcfFDTOGfJ_G"}
+    ],
+    "Data Sufficiency": [
+      {"title": "Video 1", "url": "https://youtu.be/Mw_jKb8ecds?si=vFCox096n3ClFDJk"},
+      {"title": "Video 2", "url": "https://youtu.be/0AsTYtVl2Ms?si=uZFYbAJlboMX0dC9"},
+      {"title": "Video 3", "url": "https://youtu.be/hz5anmieuBI?si=dJF31dy2yGQk66v5"}
+    ],
+    "Miscellaneous": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": "https://youtu.be/BtNY8s-wYPw?si=qlRPPFNXyA2IQSuI"},
+      {"title": "Video 3", "url": ""}
+    ]
+  },
+
+  "English": {
+    "Reading Comprehension": [
+      {"title": "Video 1", "url": "https://youtu.be/IeyahQ-4pbY?si=IlKvSlBBeaREAxwi"},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Cloze Test": [
+      {"title": "Video 1", "url": "https://youtu.be/H1AaDmjeroA?si=dN9T5u6pyX-2F3z9"},
+      {"title": "Video 2", "url": "https://youtu.be/eU5Go-j-2xE?si=fCPbQgxs2qVC5ujr"},
+      {"title": "Video 3", "url": "https://youtu.be/sPU2ZT-Q74s?si=hE7lN3ieYSWweN39"}
+    ],
+    "Fill in the Blanks": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Error Detection": [
+      {"title": "Video 1", "url": "https://youtu.be/1kDYPQdTJZk?si=BIeK4qCqUbgjDuFZ"},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Sentence Improvement": [
+      {"title": "Video 1", "url": "https://youtu.be/biKuEGYAQ0A?si=TjB-D13Gf8aVPC-0"},
+      {"title": "Video 2", "url": "https://youtu.be/TH-knGoq770?si=NoHH-FAvH3PwNGuo"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Para Jumbles": [
+      {"title": "Video 1", "url": "https://youtu.be/YHmgqlkIxEA?si=AEL77AZSvMguywrx"},
+      {"title": "Video 2", "url": "https://youtu.be/9BXsqeOk6gw?si=Z3yJVP71nys7rTC9"},
+      {"title": "Video 3", "url": "https://youtu.be/pK6yZQf3gf4?si=ReEjRoZ5GTQLPkrx"}
+    ],
+    "Sentence Connector": [
+      {"title": "Video 1", "url": "https://youtu.be/Ri1ZA0HpK9Q?si=LgGRXgWYTyimepN5"},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Phrase Replacement": [
+      {"title": "Video 1", "url": "https://youtu.be/NzofuqVnSKU?si=HknAFdKNxU3xKM6l"},
+      {"title": "Video 2", "url": "https://youtu.be/HzOdCza7fkU?si=JvVp9ZxZSuNW82UX"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Word Swap": [
+      {"title": "Video 1", "url": "https://youtu.be/05U7CNt9VUY?si=O6WzYDQ7B8gk67Zp"},
+      {"title": "Video 2", "url": "https://youtu.be/p-3xymKZ4w8?si=Jp0Cve8efb0dW-vH"},
+      {"title": "Video 3", "url": "https://youtu.be/2mt2BD08UCY?si=A90Jr3yxkER0T-Dt"}
+    ],
+    "Synonyms & Antonyms": [
+      {"title": "Video 1", "url": "https://youtu.be/0ieY9oZwjfg?si=0Shfvngk9ooLLxct"},
+      {"title": "Video 2", "url": "https://youtu.be/q8_1cd8oNuQ?si=_dNuXC8IbmYnBVrn"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Idioms & Phrases": [
+      {"title": "Video 1", "url": "https://youtu.be/OmCBLR1-Ru4?si=TFrcK1ipV8MPZwdu"},
+      {"title": "Video 2", "url": "https://youtu.be/Y9FNOalz3AM?si=Ma38h_H6j4lVm-ER"},
+      {"title": "Video 3", "url": "https://youtu.be/spU9zqlFZes?si=J1H7uFR_r7gqimeT"}
+    ]
+  },
+
+  
+  "General Awareness": {
+    "Banking Current Affairs": [
+      {"title": "Video 1", "url": "https://youtu.be/Ai_A9FW_S98?si=oA46dgYQ73kn7mHV"},
+      {"title": "Video 2", "url": "https://youtu.be/eF058SNgTdg?si=3UU2VwUJULhSdWyt"},
+      {"title": "Video 3", "url": "https://youtu.be/9ESfKCNOsEI?si=yyRq3YMf26tKjDzA"}
+    ],
+    "Economy News": [
+      {"title": "Video 1", "url": "https://youtu.be/rsjxuzRfAQs?si=AJyKIXCZJewp1US1"},
+      {"title": "Video 2", "url": "https://youtu.be/a8k1U0dMgJA?si=LmGKjVrCCXfpeeXa"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Government Schemes": [
+      {"title": "Video 1", "url": "https://youtu.be/MtM6xrxGXCk?si=8Yh_brPeHpKaCn05"},
+      {"title": "Video 2", "url": "https://youtu.be/0-MppkulyN8?si=cNopAWXk1r-dR0Pd"},
+      {"title": "Video 3", "url": "https://youtu.be/CWOvP9DDJZk?si=Fy6b_D9xxyhGpgmy"}
+    ],
+    "RBI Updates": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Budget": [
+      {"title": "Video 1", "url": "https://youtu.be/gIDZdTjz6-o?si=c89tX9FxNV9tkI6V"},
+      {"title": "Video 2", "url": "https://youtu.be/sHZG-6NNJcY?si=odfcnMIV0dgvNqVA"},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Banking Mergers": [
+      {"title": "Video 1", "url": "https://youtu.be/p3yJz7lNg5o?si=FgQmYpRLeCv1kHkz"},
+      {"title": "Video 2", "url": "https://youtu.be/ZYOj1LQqYVg?si=R2zn5YalrB1SPGxx"},
+      {"title": "Video 3", "url": "https://youtu.be/KK-u0uiis6k?si=Nx5DGJQSgzUKYXkq"}
+    ],
+    "Static GK": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Important Days": [
+      {"title": "Video 1", "url": "https://youtu.be/k2nXCyajPHw?si=1MeQGW2NGa2FYQIE"},
+      {"title": "Video 2", "url": "https://youtu.be/HMJBzT5rxvk?si=rombCJcnJVVzJXBc"},
+      {"title": "Video 3", "url": "https://youtu.be/J00BgwlC7e0?si=eYQoFSKd8e1Jania"}
+    ],
+    "Awards": [
+      {"title": "Video 1", "url": "https://youtu.be/_6bGh5vQ2gM?si=N8znZhZnwzWHhjq2"},
+      {"title": "Video 2", "url": "https://youtu.be/L5LS5myDEIg?si=m3UIz3VQFkMkNGyh"},
+      {"title": "Video 3", "url": "https://youtu.be/m8Sc7IKpxrM?si=I_5kSWD_5wiooTxf"}
+    ],
+    "Books & Authors": [
+      {"title": "Video 1", "url": "https://youtu.be/8OP7dq7g9xQ?si=z8SkQRrLTSz0Dlmi"},
+      {"title": "Video 2", "url": "https://youtu.be/HNAS_Szq0V0?si=EerxmPO4ce-kPB0k"},
+      {"title": "Video 3", "url": "https://youtu.be/X2m0Jkd9zrA?si=dE16eF8gbULGUby5"}
+    ],
+    "Sports": [
+      {"title": "Video 1", "url": "https://youtu.be/4PzoF1f563M?si=FhNJHRbFQhY47Wbl"},
+      {"title": "Video 2", "url": "https://youtu.be/knrCewYB54I?si=ynQw0fupXQUpPuhp"},
+      {"title": "Video 3", "url": "https://youtu.be/L-gfKol7Vm8?si=SjWs7wWTCZqUeD8t"}
+    ]
+  },
+
+
+  "Banking Awareness": {
+    "RBI Functions": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Monetary Policy": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Types of Banks": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Banking Terms": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "NPA": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Basel Norms": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Financial Institutions": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "NEFT": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "RTGS": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "UPI": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ]
+  },
+
+  "Computer Awareness": {
+    
+    "Hardware": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Software": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Operating System": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "MS Office": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Internet": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Networking": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Database": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Cyber Security": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Abbreviations": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ]
+  },
+
+  "Economic & Social Issues": {
+    "Indian Economy": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Poverty": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Unemployment": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Inflation": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Fiscal Policy": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Monetary Policy": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Sustainable Development": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Social Structure": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Globalization": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ]
+  },
+
+  "Agriculture & Rural Development (ARD)": {
+    "Agriculture Basics": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Soil": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Cropping Pattern": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Irrigation": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Animal Husbandry": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Forestry": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Rural Development Schemes": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Agriculture Economics": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ]
+  },
+
+  "Finance & Management": {
+    "Financial System": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Financial Markets": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Risk Management": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Derivatives": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Financial Institutions": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Management Theories": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Leadership": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Motivation": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Communication": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "HR Management": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ]
+  },
+  "Insurance Awareness": {
+    "Insurance Principles": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Types of Insurance": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Life Insurance": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "General Insurance": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "IRDAI": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Insurance Terms": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ],
+    "Insurance Products": [
+      {"title": "Video 1", "url": ""},
+      {"title": "Video 2", "url": ""},
+      {"title": "Video 3", "url": ""}
+    ]
+  }
+}

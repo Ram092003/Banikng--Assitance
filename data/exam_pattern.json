@@ -1,0 +1,428 @@
+{
+  "IBPS Clerk": {
+    "Prelims": {
+      "questions": 100,
+      "marks": 100,
+      "time": "60 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "English": "30 Q - 30 Marks - 20 Minutes",
+        "Reasoning": "35 Q - 35 Marks - 20 Minutes",
+        "Quantitative Aptitude": "35 Q - 35 Marks - 20 Minutes"
+      }
+    },
+    "Mains": {
+      "questions": 155,
+      "marks": 200,
+      "time": "120 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning + Computer": "40 Q - 60 Marks - 35 Minutes",
+        "Quantitative Aptitude": "35 Q - 50 Marks - 30 Minutes ",
+        "English": "40 Q - 40 Marks - 35 Minutes",
+        "General/Banking Awareness": "40 Q - 50 Marks - 20 Minutes"
+      }
+    }
+  },
+
+  "IBPS PO": {
+    "Prelims": {
+      "questions": 100,
+      "marks": 100,
+      "time": "60 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "English": "30 Q - 30 Marks - 20 Minutes",
+        "Reasoning": "35 Q - 35 Marks - 20 Minutes",
+        "Quantitative Aptitude": "35 Q - 35 Marks - 20 Minutes"
+      }
+    },
+    "Mains": {
+      "questions": 145,
+      "marks": 200,
+      "time": "160 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Data Analysis & Data Interpretation": "35 Q - 50 Marks - 45 Minutes",
+        "Reasoning": "40 Q - 60 Marks - 50 Minutes",
+        "English": "35 Q - 40 Marks - 40 Minutes",
+        "General/Economy/Banking/Financial Awareness": "35 Q - 50 Marks - 25 Minutes",
+        "Additonaly":"",
+        "English(Letter Writing & Essay)":"02 Q - 25 Marks - 30 Minutes" 
+      }
+    }
+  },
+    "IBPS SO": {
+    "Prelims": {
+      
+      "questions": 150,
+      "marks": 125,
+      "time": "120 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "For Law Officer and Raj Sabha Adhikari":"",
+        "English": "50 Q - 25 Marks - 40 Minutes",
+        "Reasoning": "50 Q - 50 Marks - 40 Minutes",
+        "General Awareness": "50 Q - 50 Marks - 40 Minutes",
+        "For Agriculture Field Officer, Marketing Officer, HR/Personnel Officer, IT Officer Scale 1":"",
+      
+        "english": "50 Q - 25 Marks - 40 Minutes",
+        "reasoning": "50 Q - 50 Marks - 40 Minutes",
+        "Quantitative Aptitude": "50 Q - 50 Marks - 40 Minutes"
+      
+      }
+      
+    },
+    "Mains": {
+      "questions": 0,
+      "marks": 0,
+      "time": "0",
+
+      "sections": {
+        "Professional Knowledge": ""
+        
+      }
+    }
+  },
+  "SBI Clerk": {
+    "Prelims": {
+      "questions": 100,
+      "marks": 100,
+      "time": "60 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "English": "30 Q - 30 Marks - 20 Minutes",
+        "Reasoning": "35 Q - 35 Marks - 20 Minutes",
+        "Quantitative Aptitude": "35 Q - 35 Marks - 20 Minutes"
+      }
+    },
+    "Mains": {
+      "questions": 190,
+      "marks": 200,
+      "time": "2 Hrs 40 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning + Computer": "50 Q - 60 Marks - 45 Minutes",
+        "Quantitative Aptitude": "55 Q - 50 Marks - 40 Minutes ",
+        "English": "40 Q - 40 Marks - 35 Minutes",
+        "General/Financial Awareness": "50 Q - 50 Marks - 35 Minutes"
+      }
+    }
+  },
+  "SBI PO": {
+    "Prelims": {
+      "questions": 100,
+      "marks": 100,
+      "time": "60 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "English": "30 Q - 30 Marks - 20 Minutes",
+        "Reasoning": "35 Q - 35 Marks - 20 Minutes",
+        "Quantitative Aptitude": "35 Q - 35 Marks - 20 Minutes"
+      }
+    },
+    "Mains": {
+      "questions": 190,
+      "marks": 200,
+      "time": "2 Hrs 40 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning + Computer": "50 Q - 60 Marks - 45 Minutes",
+        "Quantitative Aptitude": "55 Q - 50 Marks - 40 Minutes ",
+        "English": "40 Q - 40 Marks - 35 Minutes",
+        "General/Financial Awareness": "50 Q - 50 Marks - 35 Minutes",
+        "Additonaly":"",
+        "Descriptive":"3 Q - 50 Marks - 30 Minutes"
+      }
+    }
+  },
+  "SBI SO": {
+    "Prelims": {
+      "questions": 170,
+      "marks": 170,
+      "time": "135 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Exam Pattern for Advt. No. CRPD/SCO/2025-25/18":"",
+        "English": "35 Q - 35 Marks",
+        "Reasoning": "50 Q - 50 Marks",
+        "Quantitative Aptitude": "35 Q - 35 Marks",
+        "Civil or Electrical Engineering":"50 Q - 50 Marks",
+        "Exam Pattern for Advt. No. CRPD/SCO/2025-25/15":"",
+        "english": "20 Q - 20 Marks",
+        "reasoning": "15Q - 15 Marks",
+        "quantitative Aptitude": "15 Q - 15 Marks",
+        "General IT Knowledge":"60 Q - 100 Marks"
+      
+      }
+    }
+  },
+  "RBI Assistant": {
+    "Prelims": {
+      "questions": 100,
+      "marks": 100,
+      "time": "60 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "English": "30 Q - 30 Marks - 20 Minutes",
+        "Reasoning": "35 Q - 35 Marks - 20 Minutes",
+        "Quantitative Aptitude": "35 Q - 35 Marks - 20 Minutes"
+      }
+    },
+    "Mains": {
+      "questions": 200,
+      "marks": 200,
+      "time": "135 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning ": "40 Q - 40 Marks - 30 Minutes",
+        "Quantitative Aptitude": "40 Q - 40 Marks - 30 Minutes ",
+        "English": "40 Q - 40 Marks - 30 Minutes",
+        "General Awareness": "40 Q - 40 Marks - 25 Minutes",
+        "Computer Awareness":"40 Q - 40 Marks - 20 Minutes"
+      }
+    }
+  },
+  "RBI Grade B": {
+    "Prelims": {
+      "questions": 200,
+      "marks": 200,
+      "time": "120 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "English": "30 Q - 30 Marks ",
+        "Reasoning": "60 Q - 60 Marks ",
+        "Quantitative Aptitude": "30 Q - 30 Marks",
+        "General Awareness": "80 Q - 80 Marks" 
+      }
+    },
+    "Mains": {
+      "questions":"",
+      "marks":"",
+      "time": "",
+      "N-marks":"0.25",
+    
+      "sections": {
+        "Paper I: Economic & Social Issues": "Objective + Descriptive - 100 Marks - 120 Minutes",
+        "Paper II: English (Writing Skills)": "Descriptive - 100 Marks - 90 Minutes ",
+        "Paper III: Finance & Management": "Objective + Descriptive- 100 Marks - 120 Minutes"
+       
+      }
+    }
+  },
+  "IBPS RRB CLERK": {
+    "Prelims": {
+      "questions": 80,
+      "marks": 80,
+      "time": "45 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning": "40 Q - 40 Marks - 25 Minutes",
+        "Quantitative Aptitude": "40 Q - 40 Marks - 25 Minutes"
+
+      }
+    },
+    "Mains": {
+      "questions":"200",
+      "marks":"200",
+      "time": "120 Minutes",
+      "N-marks":"0.25",
+    
+      "sections": {
+        "Reasoning": "40 Q - 50 Marks - 30 Minutes",
+        "Quantitative Aptitude": "40 Q - 50 Marks - 30 Minutes",
+        "English": "40 Q - 40 Marks - 30 Minutes",
+        "General Awareness": "40 Q - 40 Marks - 15 Minutes",
+        "Computer Awareness":"40 Q - 20 Marks - 15 Minutes"
+
+       
+      }
+    }
+  },
+  "IBPS RRB PO": {
+    "Prelims": {
+      "questions": 80,
+      "marks": 80,
+      "time": "45 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning": "40 Q - 40 Marks - 25 Minutes",
+        "Quantitative Aptitude": "40 Q - 40 Marks - 25 Minutes"
+
+      }
+    },
+    "Mains": {
+      "questions":"200",
+      "marks":"200",
+      "time": "120 Minutes",
+      "N-marks":"0.25",
+    
+      "sections": {
+        "Reasoning": "40 Q - 50 Marks - 30 Minutes",
+        "Quantitative Aptitude": "40 Q - 50 Marks - 30 Minutes",
+        "English": "40 Q - 40 Marks - 30 Minutes",
+        "General Awareness": "40 Q - 40 Marks - 15 Minutes",
+        "Computer Awareness":"40 Q - 20 Marks - 15 Minutes"
+
+       
+      }
+    }
+  },
+  "NABARD Grade A": {
+    "Prelims": {
+      "questions": 200,
+      "marks": 200,
+      "time": "120 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning": "20 Q - 20 Marks ",
+        "English": "30 Q - 30 Marks ",
+        "Computer Awareness":"20 Q - 20 Marks",
+        "Quantitative Aptitude": "20 Q - 20 Marks ",
+        "Decision Making":"10 Q - 10 Marks",
+        "General Awareness": "20 Q - 20 Marks",
+        "Economic & Social Issues": "40 Q - 40 Marks",
+        "Agriculture & Rural Development (ARD)": "40 Q - 40 Marks"
+      }
+    },
+    "Mains": {
+      "questions":"",
+      "marks":"200",
+      "time": "Based on the exams",
+      "N-marks":"0.25",
+    
+      "sections": {
+        "Economic & Social Issues": "100 Marks - 90 Minutes",
+        "Agriculture & Rural Development (ARD)": "100 Marks - 90 Minutes",
+        "English- Online Descriptive": "3 Q - 100 Marks - 90 Minutes"
+       
+
+       
+      }
+    }
+  },
+  "NABARD Grade B": {
+    "Prelims": {
+      "questions": 200,
+      "marks": 200,
+      "time": "120 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning": "20 Q - 20 Marks ",
+        "English": "40 Q - 40 Marks ",
+        "Computer Awareness":"20 Q - 20 Marks",
+        "Quantitative Aptitude": "20 Q - 20 Marks ",
+        "General Awareness": "20 Q - 20 Marks",
+        "Economic & Social Issues": "40 Q - 40 Marks",
+        "Agriculture & Rural Development (ARD)": "40 Q - 40 Marks"
+      }
+    },
+    "Mains": {
+      "questions":"",
+      "marks":"300",
+      "time": "4.30 Hrs",
+      "N-marks":"0.25",
+    
+      "sections": {
+        "Economic & Social Issues / Finance Management ": "100 Marks - 90 Minutes",
+        "Agriculture & Rural Development (ARD)": "100 Marks - 90 Minutes",
+        "English- Descriptive": "100 Marks - 90 Minutes"
+       
+
+       
+      }
+    }
+  },
+  "SIDBI Grade A": {
+    "Prelims": {
+      "questions": 163,
+      "marks": 250,
+      "time": "180 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning": "40 Q - 60 Marks - 40 Minutes",
+        "English": "30 Q - 30 Marks - 20 Minutes",
+        "Quantitative Aptitude": "40 Q - 60 Marks - 30 Minutes ",
+        "General Awareness": "50 Q - 50 Marks - 30 Minutes",
+        "English- Descriptive": "3 Q - 50 Marks - 60 Minutes"
+      }
+    }
+  },
+  "SIDBI Grade B": {
+    "Prelims": {
+      "questions": 200,
+      "marks": 200,
+      "time": "120 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning": "40 Q - 60 Marks - 40 Minutes",
+        "English": "30 Q - 30 Marks - 20 Minutes",
+        "Quantitative Aptitude": "40 Q - 60 Marks - 30 Minutes ",
+        "General Awareness": "50 Q - 50 Marks - 30 Minutes",
+        "English- Descriptive": "3 Q - 50 Marks - 60 Minutes"
+      
+      }
+    }
+  },
+  "LIC AAO": {
+    "Prelims": {
+      "questions": 100,
+      "marks": 100,
+      "time": "60 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning": "35 Q - 35 Marks - 20 Minutes",
+        "Quantitative Aptitude": "35 Q - 35 Marks - 20 Minutes",
+        "English": "30 Q - 30 Marks - 20 Minutes"
+
+      }
+    },
+    "Mains": {
+      "questions":"120",
+      "marks":"325",
+      "time": "150 Minutes",
+      "N-marks":"0.25",
+    
+      "sections": {
+        "Reasoning": "30 Q - 90 Marks - 40 Minutes",
+        "Professional Knowledge": "30 Q - 90 Marks - 40 Minutes - Based on its role",
+        "General Awareness": "30 Q - 60 Marks - 20 Minutes",
+        "Finance & Management / Insurance Awareness":"30 Q - 60 Marks - 20 Minutes",
+        "English  Language Descriptive Paper": "2 Q - 25 Marks - 30 Minutes"
+
+       
+      }
+    }
+  },
+  "NIACL AO": {
+    "Prelims": {
+      "questions": 100,
+      "marks": 100,
+      "time": "60 Minutes",
+      "N-marks":"0.25",
+      "sections": {
+        "Reasoning": "35 Q - 35 Marks - 20 Minutes",
+        "Quantitative Aptitude": "35 Q - 35 Marks - 20 Minutes",
+        "English": "30 Q - 30 Marks - 20 Minutes"
+
+      }
+    },
+    "Mains": {
+      "questions":"200 + Letter & Essay Writing",
+      "marks":"230",
+      "time": "180 Minutes",
+      "N-marks":"0.25",
+    
+      "sections": {
+        "Reasoning": "40 Q - 40 Marks - 30 Minutes",
+        "English": "40 Q - 30 Marks - 30 Minutes",
+        "General Awareness": "40 Q - 40 Marks - 25 Minutes",
+        "Quantitative Aptitude": "40 Q - 40 Marks - 30 Minutes",
+        "Technical & Professional Knowledge":"40 Q - 40 Marks - 35 Minutes Based on tis role",
+        "Letter & Essay Writing": "30 Marks - 30 Minutes"
+
+       
+      }
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "IBPS Clerk": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English"
+    ],
+    "Mains": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English",
+      "General Awareness",
+      "Banking Awareness",
+      "Computer Awareness"
+    ]
+  },
+
+  "IBPS PO": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English"
+    ],
+    "Mains": [
+      "Data Analysis & Data Interpretation",
+      "Reasoning",
+      "English",
+      "General Awareness",
+      "Economic & Social Issues",
+      "Banking Awareness",
+      "Finance & Management"
+    ]
+  },
+
+  "IBPS SO": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English",
+      "General Awareness"
+    ],
+    "Mains": [
+      "Professional Knowledge"
+    ]
+  },
+
+  "SBI Clerk": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English"
+    ],
+    "Mains": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English",
+      "General Awareness",
+      "Computer Awareness",
+      "Finance & Management"
+    ]
+  },
+
+  "SBI PO": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English"
+    ],
+    "Mains": [
+      "Data Analysis",
+      "Reasoning",
+      "English",
+      "General Awareness",
+      "Computer Awareness",
+      "Data Analysis & Data Interpretation",
+      "Banking Awareness",
+      "Economic & Social Issues"
+    ]
+  },
+
+  
+  "SBI SO": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English",
+      "Civil or Electrical Engineering",
+      "General IT Knowledge"
+    ]
+    
+  },
+
+  "RBI Assistant": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English"
+    ],
+    "Mains": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English",
+      "General Awareness",
+      "Computer Awareness"
+    ]
+  },
+
+  "RBI Grade B": {
+    "Prelims": [
+      "General Awareness",
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English"
+    ],
+    "Mains": [
+      "Economic & Social Issues",
+      "Finance & Management",
+      "English"
+    ]
+  },
+
+  "IBPS RRB CLERK": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning"  
+    ],
+    "Mains": [
+      "Reasoning",
+      "Computer Awareness",
+      "English",
+      "Quantitative Aptitude",
+      "General Awareness"
+    ]
+  },
+
+  "IBPS RRB PO": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning"  
+    ],
+    "Mains": [
+      "Computer Awareness",
+      "General Awareness",
+      "English",
+      "Reasoning",
+      "Quantitative Aptitude"
+    ]
+  },
+
+  "NABARD Grade A": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English",
+      "General Awareness",
+      "Computer Awareness",
+      "Economic & Social Issues",
+      "Agriculture & Rural Development (ARD)"
+    ],
+    "Mains": [
+      "Economic & Social Issues",
+      "Agriculture & Rural Development (ARD)",
+      "English"
+    ]
+  },
+
+  "NABARD Grade B": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English",
+      "General Awareness",
+      "Computer Awareness",
+      "Economic & Social Issues",
+      "Agriculture & Rural Development (ARD)"
+    ],
+    "Mains": [
+      "Economic & Social Issues",
+      "Agriculture & Rural Development",
+      "English",
+      "Finance & Management"
+    ]
+  },
+
+  "SIDBI Grade A": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English",
+      "General Awareness",
+      "Finance & Management"
+    ]
+  },
+
+  "SIDBI Grade B": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English",
+      "General Awareness",
+      "Finance & Management"
+    ]
+   
+  },
+
+  "LIC AAO": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English"
+    ],
+    "Mains": [
+      "Reasoning",
+      "General Awareness",
+      "Finance & Management",
+      "Insurance Awareness"
+    ]
+  },
+
+   "NIACL AO": {
+    "Prelims": [
+      "Quantitative Aptitude",
+      "Reasoning",
+      "English"
+    ],
+    "Mains": [
+      "Reasoning",
+      "Quantitative Aptitude",
+      "General Awareness",
+      "English"
+    ]
+  }
+  
+
+
+}

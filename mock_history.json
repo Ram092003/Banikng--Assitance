@@ -1,0 +1,32 @@
+[
+  {
+    "exam": "IBPS Clerk",
+    "score": -0.5,
+    "correct": 0,
+    "wrong": 2,
+    "unattempted": 83,
+    "total_questions": 85,
+    "section_wise": {
+      "English": {
+        "correct": 0,
+        "wrong": 1,
+        "unattempted": 29,
+        "score": -0.25
+      },
+      "Reasoning": {
+        "correct": 0,
+        "wrong": 1,
+        "unattempted": 19,
+        "score": -0.25
+      },
+      "Quantitative Aptitude": {
+        "correct": 0,
+        "wrong": 0,
+        "unattempted": 35,
+        "score": 0.0
+      }
+    },
+    "timestamp": "2026-04-13 15:08:12",
+    "username": "ramgopal"
+  }
+]
